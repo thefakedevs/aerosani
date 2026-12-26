@@ -1,0 +1,8 @@
+.gradle/
+.work/
+build/
+run*/
+.idea/
+__pycache__/
+docs/*.png
+model/*.png

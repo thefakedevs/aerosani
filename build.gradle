@@ -1,0 +1,43 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+group = 'ru.svocraft'
+version = '1.1.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+repositories {
+    mavenCentral()
+    maven { url = 'https://api.modrinth.com/maven'; content { includeGroup 'maven.modrinth' } }
+}
+configurations { vehicleLibraries }
+def unpackLibraries = tasks.register('unpackLibraries', Sync) {
+    from({ configurations.vehicleLibraries.collect { zipTree(it) } })
+    include 'META-INF/jarjar/simplebedrockmodel*.jar', 'META-INF/jarjar/kotlin-stdlib-*.jar'
+    into layout.buildDirectory.dir('vehicleDeps')
+}
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    implementation 'maven.modrinth:superb-warfare:izD7dnxq'
+    implementation 'maven.modrinth:kotlin-for-forge:9ZlVvei8'
+}
+configurations.vehicleLibraries.extendsFrom(configurations.implementation)
+def unpackAnimation = tasks.register('unpackAnimation', Sync) {
+    dependsOn unpackLibraries
+    from({ fileTree('build/vehicleDeps').matching { include '**/simple*.jar' }.collect { zipTree(it) } })
+    include 'META-INF/jarjar/mae*.jar'
+    into layout.buildDirectory.dir('animationDeps')
+}
+dependencies {
+    compileOnly fileTree('build/vehicleDeps') { include '**/*.jar' }.builtBy(unpackLibraries)
+    compileOnly fileTree('build/animationDeps') { include '**/*.jar' }.builtBy(unpackAnimation)
+}
+neoForge {
+    version = '21.1.268'
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui'; gameDirectory = file('runServer') }
+    }
+    mods { aerosani { sourceSet sourceSets.main } }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+test { useJUnit() }

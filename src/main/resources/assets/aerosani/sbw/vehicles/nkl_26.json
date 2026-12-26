@@ -1,0 +1,6 @@
+{
+  "Models": [{
+    "Model": "aerosani:models/bedrock/vehicle/nkl_26.geo.json",
+    "Texture": "aerosani:textures/bedrock/vehicle/nkl_26.png"
+  }]
+}

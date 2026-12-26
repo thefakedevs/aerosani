@@ -1,0 +1,33 @@
+TRIAL previous sled at (-16.920995597218187, -60.0, 238.38166937145925) ammo=61
+TRIAL use kit CONSUME
+TRIAL seats=2 driverWeapon=false gunnerWeapon=true
+TRIAL t=20 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=0 shots=0 hits=0 role=-1 ground=true
+TRIAL t=40 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=0 shots=0 hits=0 role=-1 ground=true
+TRIAL t=60 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=0 shots=0 hits=0 role=-1 ground=true
+TRIAL t=80 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=63 shots=0 hits=0 role=-1 ground=true
+TRIAL mounted=0,1
+TRIAL t=95 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=63 shots=0 hits=0 role=1 ground=true
+TRIAL t=100 z=0.50 speed=0.00 yaw=0.0 turret=-0.0 ammo=63 shots=0 hits=0 role=1 ground=true
+TRIAL t=115 z=0.50 speed=0.00 yaw=0.0 turret=-0.0 ammo=63 shots=0 hits=0 role=1 ground=true
+TRIAL t=120 z=0.50 speed=0.00 yaw=0.0 turret=-0.0 ammo=61 shots=2 hits=2 role=1 ground=true
+TRIAL t=140 z=1.00 speed=8.06 yaw=0.0 turret=-0.0 ammo=58 shots=5 hits=5 role=1 ground=true
+TRIAL t=160 z=6.18 speed=28.22 yaw=0.0 turret=-0.0 ammo=58 shots=5 hits=5 role=1 ground=true
+TRIAL t=180 z=16.96 speed=48.38 yaw=0.0 turret=-0.0 ammo=58 shots=5 hits=5 role=1 ground=true
+TRIAL t=200 z=30.84 speed=50.00 yaw=0.0 turret=-0.0 ammo=58 shots=5 hits=5 role=1 ground=true
+TRIAL t=220 z=44.73 speed=50.00 yaw=0.0 turret=-0.0 ammo=58 shots=5 hits=5 role=1 ground=true
+TRIAL t=240 z=58.62 speed=50.00 yaw=0.0 turret=-0.0 ammo=58 shots=5 hits=5 role=1 ground=true
+TRIAL t=260 z=72.51 speed=50.00 yaw=0.0 turret=-0.0 ammo=58 shots=5 hits=5 role=1 ground=true
+TRIAL t=280 z=86.40 speed=50.00 yaw=0.0 turret=-0.0 ammo=54 shots=9 hits=5 role=1 ground=true
+TRIAL t=300 z=100.29 speed=50.00 yaw=0.0 turret=-0.0 ammo=48 shots=15 hits=5 role=1 ground=true
+TRIAL t=320 z=114.68 speed=58.06 yaw=0.0 turret=-0.0 ammo=41 shots=22 hits=5 role=1 ground=true
+TRIAL t=340 z=133.66 speed=75.00 yaw=0.0 turret=-0.0 ammo=34 shots=29 hits=5 role=1 ground=true
+TRIAL t=360 z=154.49 speed=75.00 yaw=0.0 turret=6.4 ammo=28 shots=35 hits=5 role=1 ground=true
+TRIAL t=380 z=175.32 speed=75.00 yaw=0.0 turret=2.8 ammo=21 shots=42 hits=5 role=1 ground=true
+TRIAL t=400 z=196.16 speed=75.00 yaw=0.0 turret=2.8 ammo=14 shots=49 hits=5 role=1 ground=true
+TRIAL t=420 z=216.99 speed=75.00 yaw=8.9 turret=11.7 ammo=7 shots=56 hits=5 role=1 ground=true
+TRIAL t=440 z=233.96 speed=53.07 yaw=61.3 turret=64.1 ammo=1 shots=62 hits=5 role=1 ground=true
+TRIAL t=460 z=236.20 speed=17.39 yaw=99.5 turret=102.3 ammo=0 shots=63 hits=5 role=1 ground=true
+TRIAL t=480 z=236.14 speed=0.00 yaw=99.8 turret=102.6 ammo=0 shots=63 hits=5 role=1 ground=true
+TRIAL t=500 z=236.14 speed=0.00 yaw=99.8 turret=102.6 ammo=0 shots=63 hits=5 role=1 ground=true
+TRIAL t=520 z=236.14 speed=0.00 yaw=99.8 turret=102.6 ammo=63 shots=63 hits=5 role=1 ground=true
+TRIAL t=540 z=236.14 speed=0.00 yaw=99.8 turret=102.6 ammo=63 shots=63 hits=5 role=1 ground=true

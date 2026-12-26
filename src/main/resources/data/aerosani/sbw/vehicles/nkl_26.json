@@ -1,0 +1,44 @@
+{
+  "Type": "Car", "MaxHealth": 60, "Mass": 1.26, "UpStep": 1.05,
+  "MaxEnergy": 0, "EngineSound": "superbwarfare:ju_87_engine",
+  "VehicleContainerType": "Small",
+  "VehicleIcon": "aerosani:textures/vehicle_icon/nkl_26_icon.png",
+  "ContainerIcon": "superbwarfare:textures/gui/vehicle/type/civilian.png",
+  "ThirdPersonCameraPos": [0, 0.6, 3.4],
+  "TerrainCompat": [[1.09,0,1.53],[-1.09,0,1.53],[1.09,0,-1.53],[-1.09,0,-1.53]],
+  "TerrainCompatRotateRate": 1.5, "InertiaRotateRate": 0.45,
+  "OBB": [
+    {"Part":"Collision","Position":[0,0.82,0],"Size":[1.25,0.82,2.52]},
+    {"Position":[0,1.25,0.4],"Size":[0.72,0.84,1.92]},
+    {"Position":[0,1.42,-1.86],"Size":[0.52,0.52,0.42]}
+  ],
+  "TurretControllerIndex": 1, "TurretTurnSpeed": [11,9],
+  "TurretPos": [0,2.625,-0.625], "TurretPitchRange": [-12,60], "BarrelPos": [0,0,0],
+  "Seats": [
+    {
+      "Transform":"Vehicle", "Position":[0,0.21,1.1], "IsEnclosed":false, "DamageAbsorbRate":0,
+      "RotateWithVehicle":true, "MinYaw":-90, "MaxYaw":90, "BanHand":true,
+      "CameraPos":{"Transform":"Vehicle","Position":[0,1.71,0.82],"UseFixedCameraPos":true},
+      "DismountInfo":{"Transform":"Vehicle","Position":[1.8,0.1,0.6]}
+    },
+    {
+      "Transform":"Turret", "Position":[0,-1.49,-0.36], "Pose":"MachineGunStand", "IsEnclosed":false, "DamageAbsorbRate":0,
+      "Weapons":["MachineGun"], "MinPitch":-60, "MaxPitch":12, "BanHand":true,
+      "CameraPos":{"Transform":"Barrel","Position":[0,0.22,-0.55],"Direction":"Barrel","UseFixedCameraPos":true},
+      "DismountInfo":{"Transform":"Vehicle","Position":[-1.8,0.1,-0.4]}
+    }
+  ],
+  "Weapons": {
+    "MachineGun": {
+      "Icon":"superbwarfare:textures/overlay/vehicle/weapon/icons/gun_7_62mm.png",
+      "Name":"weapon.aerosani.dt", "AmmoType":"@RifleAmmo", "Magazine":63,
+      "DefaultFireMode":"Auto", "AvailableFireModes":"Auto", "EmptyReloadTime":70,
+      "Projectile":"superbwarfare:projectile", "DefaultZoom":2, "RPM":600,
+      "Damage":10, "BypassesArmor":0.28, "Velocity":29, "Spread":0.36,
+      "ShootAnimationTime":1, "RecoilTime":10, "RecoilForce":0.04,
+      "ShootPos":{"Transform":"Barrel","Positions":[[0,0,1.13]],"Directions":["Barrel"]},
+      "Crosshair":"@VehicleCommonGun", "CrosshairColor":"0xFFFFFF",
+      "SoundInfo":{"Fire1P":"superbwarfare:coax_fire_1p","Fire3P":"superbwarfare:m_60_fire_3p","Fire3PFar":"superbwarfare:m_60_far","Fire3PVeryFar":"superbwarfare:m_60_veryfar"}
+    }
+  }
+}

@@ -1,0 +1,83 @@
+TRIAL previous sled at (-33.53331267898946, -60.0, 264.0584446620038) ammo=46
+TRIAL use kit CONSUME
+TRIAL seats=2 driverWeapon=false gunnerWeapon=true
+TRIAL t=20 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=0 shots=0 hits=0 role=-1 ground=true
+VIEW 20 z=0.5 yaw=0.0 turret=0.0 role=-1 rotor=0.0 skis=0.0
+TRIAL t=40 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=0 shots=0 hits=0 role=-1 ground=true
+VIEW 40 z=0.5 yaw=0.0 turret=0.0 role=-1 rotor=0.0 skis=0.0
+TRIAL t=60 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=0 shots=0 hits=0 role=-1 ground=true
+VIEW 60 z=0.5 yaw=0.0 turret=0.0 role=-1 rotor=0.0 skis=0.0
+TRIAL t=80 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=63 shots=0 hits=0 role=-1 ground=true
+TRIAL mounted=0,0
+TRIAL t=95 z=0.50 speed=0.00 yaw=0.0 turret=0.0 ammo=63 shots=0 hits=0 role=0 ground=true
+TRIAL t=100 z=0.50 speed=0.00 yaw=0.0 turret=36.0 ammo=63 shots=0 hits=0 role=1 ground=true
+TRIAL t=115 z=0.50 speed=0.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=1 ground=true
+TRIAL t=120 z=0.50 speed=0.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=140 z=3.44 speed=20.16 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=160 z=11.98 speed=40.32 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=180 z=25.29 speed=50.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=200 z=39.18 speed=50.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=220 z=53.07 speed=50.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=240 z=66.96 speed=50.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=260 z=80.84 speed=50.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=280 z=94.73 speed=50.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=300 z=108.62 speed=50.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=320 z=125.45 speed=70.16 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=340 z=146.16 speed=75.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=360 z=166.99 speed=75.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=380 z=187.82 speed=75.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=400 z=208.66 speed=75.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=420 z=229.49 speed=75.00 yaw=0.0 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+TRIAL t=440 z=250.31 speed=75.00 yaw=18.4 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+VIEW 80 z=258.1579294718508 yaw=37.958424 turret=89.92999 role=0 rotor=39.0692 skis=-0.38652575
+TRIAL t=460 z=264.48 speed=50.00 yaw=72.2 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+VIEW 100 z=265.66786687231587 yaw=89.805885 turret=89.92999 role=0 rotor=70.104805 skis=-0.23725186
+TRIAL t=480 z=265.18 speed=50.00 yaw=95.3 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+VIEW 120 z=264.676128344371 yaw=95.526634 turret=89.92999 role=0 rotor=99.30479 skis=-0.0016485485
+TRIAL t=500 z=264.12 speed=14.72 yaw=95.5 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+VIEW 140 z=264.0911405899505 yaw=95.54956 turret=89.92999 role=0 rotor=113.76348 skis=-1.14549675E-5
+TRIAL t=520 z=264.09 speed=0.00 yaw=95.5 turret=89.9 ammo=59 shots=4 hits=0 role=0 ground=true
+VIEW 160 z=264.09033203125 yaw=95.548676 turret=89.92999 role=0 rotor=116.963554 skis=-7.959505E-8
+TRIAL t=540 z=264.09 speed=0.00 yaw=95.5 turret=89.9 ammo=59 shots=4 hits=0 role=1 ground=true
+VIEW 180 z=264.09033203125 yaw=95.548676 turret=89.93059 role=1 rotor=118.723595 skis=-5.5306754E-10
+TRIAL t=560 z=264.09 speed=0.00 yaw=95.5 turret=89.9 ammo=56 shots=7 hits=0 role=1 ground=true
+VIEW 200 z=264.09033203125 yaw=95.548676 turret=86.93139 role=1 rotor=118.723595 skis=-3.842999E-12
+TRIAL t=580 z=264.09 speed=0.00 yaw=95.5 turret=86.9 ammo=49 shots=14 hits=0 role=1 ground=true
+VIEW 220 z=264.09033203125 yaw=95.548676 turret=85.43153 role=1 rotor=118.723595 skis=-1.9489713E-13
+TRIAL t=590 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=1 ground=true
+TRIAL t=600 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=1 ground=true
+VIEW 240 z=264.09033203125 yaw=95.548676 turret=85.431694 role=1 rotor=118.723595 skis=-1.354246E-15
+TRIAL t=620 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=1 ground=true
+VIEW 260 z=264.09033203125 yaw=95.548676 turret=85.431694 role=1 rotor=118.723595 skis=-9.410001E-18
+TRIAL t=640 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 280 z=264.09033203125 yaw=95.548676 turret=85.431694 role=-1 rotor=118.723595 skis=-6.5385525E-20
+TRIAL t=660 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 300 z=264.09033203125 yaw=95.548676 turret=85.431694 role=-1 rotor=118.723595 skis=-4.543324E-22
+TRIAL t=680 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 320 z=264.09033203125 yaw=95.548676 turret=85.431694 role=-1 rotor=118.723595 skis=-3.156936E-24
+TRIAL t=700 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 340 z=264.09033203125 yaw=95.548676 turret=85.431694 role=-1 rotor=118.723595 skis=-2.1936023E-26
+TRIAL t=720 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 360 z=264.09033203125 yaw=95.548676 turret=85.431694 role=-1 rotor=118.723595 skis=-1.5242281E-28
+TRIAL t=740 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 380 z=264.09033203125 yaw=95.548676 turret=85.431694 role=-1 rotor=118.723595 skis=-1.0591124E-30
+TRIAL t=760 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 400 z=264.09033203125 yaw=95.548676 turret=85.431694 role=-1 rotor=118.723595 skis=-7.359261E-33
+TRIAL t=780 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 420 z=264.09033203125 yaw=95.548676 turret=85.431694 role=-1 rotor=118.723595 skis=-5.1135944E-35
+TRIAL t=800 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 440 z=264.09033203125 yaw=95.548676 turret=85.431694 role=-1 rotor=118.723595 skis=-3.553189E-37
+TRIAL t=820 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 460 z=264.0904396601302 yaw=94.682465 turret=85.431694 role=-1 rotor=118.723595 skis=-2.46894E-39
+TRIAL t=840 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 480 z=264.0904396601302 yaw=94.682465 turret=85.431694 role=-1 rotor=118.723595 skis=-1.7155E-41
+TRIAL t=860 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 500 z=264.0904396601302 yaw=94.682465 turret=85.431694 role=-1 rotor=118.723595 skis=-1.19E-43
+TRIAL t=880 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 520 z=264.0904396601302 yaw=94.682465 turret=85.431694 role=-1 rotor=118.723595 skis=-2.8E-45
+TRIAL t=900 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 540 z=264.0904396601302 yaw=94.682465 turret=85.431694 role=-1 rotor=118.723595 skis=-2.8E-45
+TRIAL t=920 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 560 z=264.0904396601302 yaw=94.682465 turret=85.431694 role=-1 rotor=118.723595 skis=-2.8E-45
+TRIAL t=940 z=264.09 speed=0.00 yaw=95.5 turret=85.4 ammo=46 shots=17 hits=0 role=-1 ground=true
+VIEW 580 z=264.0904396601302 yaw=94.682465 turret=85.431694 role=-1 rotor=118.723595 skis=-2.8E-45
