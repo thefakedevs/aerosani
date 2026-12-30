@@ -1,0 +1,167 @@
+Aerosani 1.2.1 / Minecraft 1.21.1 / NeoForge 21.1.268 / SBW 0.8.9.2-hotfix / Java 21
+aerosani-1.2.0.jar  SHA-256 aad33bfcd14365c15b10656f74c27ed564f7e2fac4a1e7660ddcf9792d624eeb
+aerosani-1.2.1.jar  SHA-256 ee9707ee4fcfeac149354560ad703c1345e8ce6f7d4648afbd79561e4b515fb5
+
+Dedicated server / 1.2.0 baseline
+BENCH superbwarfare:sodayo_pick_up HP=175.0 engine=50.0 wheel=50.0 repair=0.05 after=200 burn=0.1
+BENCH aerosani:atv_4x4 HP=48.0 engine=22.0 wheel=12.0 repair=0.05 after=200 burn=0.1
+BENCH shot=1 pickup=174.443 ATV=42.000 wreck=false engine=22.00 wheel=12.00
+BENCH impact t=38 v=0.44 type=wall z=15.73 y=-60.00 hp=48.000 driver=true
+BENCH impact t=38 v=1.00 type=wall z=16.69 y=-60.00 hp=41.428 driver=true
+BENCH impact t=38 v=1.20 type=wall z=16.64 y=-59.35 hp=34.946 driver=true
+BENCH impact t=38 v=1.20 type=step z=29.89 y=-59.89 hp=48.000 driver=true
+BENCH hit=minecraft:player_explosion before=48 raw=20 after=28.0
+BENCH hit=superbwarfare:custom_explosion before=48 raw=20 after=28.0
+BENCH hit=superbwarfare:projectile_explosion before=48 raw=20 after=28.0
+BENCH hit=superbwarfare:vehicle_strike before=48 raw=20 after=33.0
+BENCH shot=8 pickup=170.546 ATV=-0.300 wreck=true engine=22.00 wheel=12.00
+BENCH END
+
+Dedicated server / 1.2.1
+BENCH superbwarfare:sodayo_pick_up HP=175.0 engine=50.0 wheel=50.0 repair=0.05 after=200 burn=0.1
+BENCH aerosani:atv_4x4 HP=48.0 engine=22.0 wheel=12.0 repair=0.05 after=200 burn=0.1
+BENCH shot=1 pickup=174.443 ATV=42.000 wreck=false engine=22.00 wheel=12.00
+BENCH shot=2 pickup=173.886 ATV=36.000 wreck=false engine=22.00 wheel=12.00
+BENCH shot=3 pickup=173.330 ATV=30.000 wreck=false engine=22.00 wheel=12.00
+BENCH impact t=38 v=0.44 type=wall z=15.73 y=-60.00 hp=48.000 driver=true
+BENCH impact t=38 v=1.00 type=wall z=16.69 y=-60.00 hp=36.499 driver=true
+BENCH impact t=38 v=1.20 type=wall z=16.64 y=-59.35 hp=25.155 driver=true
+BENCH impact t=38 v=1.20 type=step z=29.89 y=-59.89 hp=48.000 driver=true
+BENCH shot=4 pickup=172.773 ATV=24.000 wreck=false engine=22.00 wheel=12.00
+BENCH hit=minecraft:player_explosion before=48 raw=20 after=18.0
+BENCH hit=superbwarfare:custom_explosion before=48 raw=20 after=18.0
+BENCH hit=superbwarfare:projectile_explosion before=48 raw=20 after=18.0
+BENCH hit=superbwarfare:vehicle_strike before=48 raw=20 after=21.75
+BENCH shot=5 pickup=172.216 ATV=18.000 wreck=false engine=22.00 wheel=12.00
+BENCH shot=6 pickup=171.659 ATV=12.000 wreck=false engine=22.00 wheel=12.00
+BENCH shot=7 pickup=171.102 ATV=6.000 wreck=false engine=22.00 wheel=12.00
+BENCH shot=8 pickup=170.546 ATV=-0.300 wreck=true engine=22.00 wheel=12.00
+BENCH END
+
+PrimedTnt / 1.2.0 / IDs 0-9 ignited by a separate entity, 10-11 ownerless, 12-13 SBW CustomExplosion, 14-15 ownerless, 16 separate igniter, 17 driver. dx in blocks
+TNT t=29 id=0 dx=1.5 hp=5.777 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=1 dx=2.0 hp=10.258 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=2 dx=2.5 hp=14.522 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=3 dx=3.0 hp=18.567 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=4 dx=3.5 hp=22.395 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=5 dx=4.0 hp=26.003 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=6 dx=4.5 hp=29.393 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=7 dx=5.0 hp=32.565 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=8 dx=6.0 hp=38.252 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=9 dx=7.0 hp=43.064 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=10 dx=2.0 hp=48.000 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=11 dx=2.0 hp=10.258 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=12 dx=2.0 hp=15.667 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=13 dx=2.0 hp=15.667 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=14 dx=4.0 hp=48.000 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=15 dx=4.0 hp=26.003 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=16 dx=4.0 hp=26.003 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=17 dx=4.0 hp=48.000 wreck=false engine=false removed=false duration=-1
+TNT END
+
+PrimedTnt / 1.2.1 / IDs 0-9 ignited by a separate entity, 10-11 ownerless, 12-13 SBW CustomExplosion, 14-15 ownerless, 16 separate igniter, 17 driver. dx in blocks
+TNT t=29 id=0 dx=1.5 hp=-1.100 wreck=true engine=false removed=false duration=0
+TNT t=29 id=1 dx=2.0 hp=-1.100 wreck=true engine=false removed=false duration=0
+TNT t=29 id=2 dx=2.5 hp=-1.100 wreck=true engine=false removed=false duration=0
+TNT t=29 id=3 dx=3.0 hp=3.751 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=4 dx=3.5 hp=9.592 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=5 dx=4.0 hp=15.005 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=6 dx=4.5 hp=20.090 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=7 dx=5.0 hp=24.847 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=8 dx=6.0 hp=33.377 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=9 dx=7.0 hp=40.596 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=10 dx=2.0 hp=-1.100 wreck=true engine=false removed=false duration=0
+TNT t=29 id=11 dx=2.0 hp=-1.100 wreck=true engine=false removed=false duration=0
+TNT t=29 id=12 dx=2.0 hp=-0.600 wreck=true engine=false removed=false duration=0
+TNT t=29 id=13 dx=2.0 hp=-0.600 wreck=true engine=false removed=false duration=0
+TNT t=29 id=14 dx=4.0 hp=15.005 wreck=false engine=false removed=false duration=-1
+TNT t=29 id=15 dx=4.0 hp=15.005 wreck=false engine=true removed=false duration=-1
+TNT t=29 id=16 dx=4.0 hp=15.005 wreck=false engine=true removed=false duration=-1
+TNT t=29 id=17 dx=4.0 hp=48.000 wreck=false engine=true removed=false duration=-1
+TNT t=500 id=0 dx=1.5 hp=-48.200 wreck=true engine=false removed=true duration=471
+TNT t=500 id=1 dx=2.0 hp=-48.200 wreck=true engine=false removed=true duration=471
+TNT t=500 id=2 dx=2.5 hp=-48.200 wreck=true engine=false removed=true duration=471
+TNT t=500 id=10 dx=2.0 hp=-48.200 wreck=true engine=false removed=true duration=471
+TNT t=500 id=11 dx=2.0 hp=-48.200 wreck=true engine=false removed=true duration=471
+TNT t=505 id=12 dx=2.0 hp=-48.199 wreck=true engine=false removed=true duration=476
+TNT t=505 id=13 dx=2.0 hp=-48.199 wreck=true engine=false removed=true duration=476
+TNT END
+
+Client with integrated server / 1.2.1 / OpenAL stereo PCM, offset in bytes, band gain@pitch
+RIDE 41 play aerosani:atv.idle from=Loop wav=1962052
+RIDE 90 mix seat=0 run=true power=0.00 speed=0.0 panel=0.00 rpm=1.150 wav=2416708 channels atv.idle:0.173@0.760
+RIDE 123 mix seat=0 run=true power=0.00 speed=0.0 panel=0.00 rpm=1.150 wav=2732100 channels atv.idle:0.173@0.760
+RIDE 134 play aerosani:atv.load from=Loop wav=2818116
+RIDE 150 mix seat=0 run=true power=1.00 speed=48.8 panel=46.49 rpm=4.925 wav=2969668 channels atv.idle:0.000@1.908 atv.load:0.470@0.761
+RIDE 180 mix seat=0 run=true power=1.00 speed=72.0 panel=72.00 rpm=6.805 wav=3293252 channels atv.load:0.519@0.998
+RIDE 219 mix seat=0 run=true power=1.15 speed=86.4 panel=86.40 rpm=7.891 wav=3653700 channels atv.load:0.547@1.135
+RIDE 237 play aerosani:atv.idle from=Loop wav=3829828
+RIDE 246 mix seat=0 run=true power=0.00 speed=48.1 panel=50.02 rpm=3.481 wav=3915844 channels atv.load:0.107@0.579 atv.idle:0.208@1.545
+RIDE 252 play minecraft:block.rooted_dirt.fall from=SimpleSoundInstance wav=3973188
+RIDE 255 mix seat=0 run=true power=0.00 speed=15.8 panel=22.28 rpm=2.521 wav=3997764 channels atv.load:0.000@0.520 atv.idle:0.209@1.221
+RIDE 287 play aerosani:atv.load from=Loop wav=4304964
+RIDE 306 mix seat=0 run=true power=-1.00 speed=18.0 panel=-18.00 rpm=4.543 wav=4481092 channels atv.idle:0.048@1.902 atv.load:0.457@0.713
+RIDE 322 play superbwarfare:car_horn from=VehicleHornSound wav=4644932
+RIDE 324 mix seat=0 run=true power=0.00 speed=0.0 panel=-0.01 rpm=1.214 wav=4665412 channels atv.idle:0.175@0.782 car_horn:0.810@1.000
+RIDE 339 mix seat=0 run=true power=0.00 speed=0.0 panel=-0.00 rpm=1.150 wav=4808772 channels atv.idle:0.173@0.760
+RIDE 345 mix outside wav=4866116 channels
+RIDE 352 play aerosani:atv.idle from=Loop wav=4923460
+RIDE 354 mix seat=0 run=true power=0.00 speed=0.0 panel=-0.00 rpm=0.796 wav=4943940 channels atv.idle:0.113@0.760
+RIDE 355 play aerosani:atv.idle from=Loop wav=4968516
+RIDE 360 mix seat=0 run=true power=0.00 speed=0.0 panel=-0.00 rpm=1.115 wav=4984900 channels atv.idle:0.167@0.760
+RIDE 369 mix seat=0 run=false power=0.00 speed=0.0 panel=-0.00 rpm=0.166 wav=5103684 channels
+RIDE 379 play aerosani:atv.idle from=Loop wav=5189700
+RIDE 387 mix seat=0 run=true power=0.00 speed=0.0 panel=-0.00 rpm=1.114 wav=5267524 channels atv.idle:0.167@0.760
+RIDE 422 fire previous=48.0
+RIDE 433 fire previous=42.0
+RIDE 444 fire previous=36.0
+RIDE 455 fire previous=30.0
+RIDE 466 fire previous=24.0
+RIDE 477 fire previous=18.0
+RIDE 488 fire previous=12.0
+RIDE 499 fire previous=5.9999995
+RIDE 502 WRECK hp=-0.10000048
+RIDE 504 play superbwarfare:mini_explosion from=SimpleSoundInstance wav=6389828
+RIDE 515 play minecraft:block.fire.ambient from=SimpleSoundInstance wav=6496324
+RIDE 550 hull=-4.899998 wreck=true removed=false
+RIDE 750 hull=-24.900059 wreck=true removed=false
+RIDE 975 hull=-47.39985 wreck=true removed=false
+RIDE 983 REMOVED hp=-48.199837 duration=481
+RIDE 1000 hull=-48.199837 wreck=true removed=true
+RIDE 1007 Complete frames=1097
+
+Dedicated server / 1.2.1 / two clients
+NET-ATV Horn working=true inventory=27
+NET-ATV Blocked exit actual=(-1.0756746795720118, -59.86912603929109, 141.67613683250576) clear=true delta=0.0
+NET-ATV Released on exit=true
+NET-ATV Driver move rear=true released=true
+NET-ATV Passenger restored 1.7999999523162842
+NET-ATV RESULT samples=319 overlap=0 top=86.39999999999999 backwards=-18.000000421500474 yaw=43.082157135009766 steering=0.5235987901687622 climb=0.9732934506860431 hp=48.0 en=1195014
+NET-ATV Mount for listener true
+NET-ATV END
+
+AtvDriver / 1.2.1 / d from camera in blocks
+NET-ATV audio t=96 seat=true d=2.2 wav=2580548 channels atv.load:0.519@0.998
+NET-ATV audio t=132 seat=true d=2.3 wav=2928708 channels atv.load:0.547@1.135
+NET-ATV play superbwarfare:wheel_vehicle_skip from=SkipSound wav=3174468
+NET-ATV play minecraft:block.grass.fall from=SimpleSoundInstance wav=3731524
+NET-ATV audio t=388 seat=true d=7.7 wav=5386308 channels atv.idle:0.171@0.760
+NET-ATV audio t=400 seat=true d=7.7 wav=5496900 channels atv.idle:0.173@0.760
+NET-ATV audio t=416 seat=true d=7.7 wav=5652548 channels atv.idle:0.173@0.760
+NET-ATV audio t=436 seat=true d=7.7 wav=5845060 channels atv.idle:0.173@0.760
+NET-ATV audio t=460 seat=true d=7.7 wav=6078532 channels atv.idle:0.173@0.760
+NET-ATV audio t=488 seat=false d=4.7 wav=6357060 channels
+NET-ATV EXIT timeout=false done=true
+
+AtvRider / 1.2.1 / d from camera in blocks
+NET-ATV audio t=96 seat=true d=9.5 wav=2584644 channels atv.load:0.520@1.004
+NET-ATV audio t=132 seat=true d=10.0 wav=2928708 channels atv.load:0.547@1.135
+NET-ATV play superbwarfare:wheel_vehicle_skip from=SkipSound wav=3063876
+NET-ATV play minecraft:block.grass.fall from=SimpleSoundInstance wav=3620932
+NET-ATV audio t=388 seat=false d=19.4 wav=5386308 channels atv.idle:0.173@0.760
+NET-ATV audio t=400 seat=false d=48.8 wav=5500996 channels
+NET-ATV audio t=416 seat=false d=66.0 wav=5652548 channels
+NET-ATV audio t=436 seat=false d=36.0 wav=5845060 channels atv.idle:0.173@0.760
+NET-ATV audio t=460 seat=false d=11.1 wav=6078532 channels atv.idle:0.173@0.760
+NET-ATV audio t=488 seat=false d=11.1 wav=6348868 channels
+NET-ATV EXIT timeout=false done=true

@@ -1,1 +1,8 @@
-{"entity.aerosani.nkl_26":"Аэросани НКЛ-26","item.aerosani.nkl_26":"Аэросани НКЛ-26","weapon.aerosani.dt":"ДТ-29 • 7,62 мм"}
+{
+  "entity.aerosani.nkl_26": "Аэросани НКЛ-26",
+  "item.aerosani.nkl_26": "Аэросани НКЛ-26",
+  "weapon.aerosani.dt": "ДТ-29 • 7,62 мм",
+  "entity.aerosani.atv_4x4": "Армейский квадроцикл 4×4",
+  "item.aerosani.atv_4x4": "Армейский квадроцикл 4×4",
+  "subtitles.aerosani.atv_engine": "Работает двигатель квадроцикла"
+}

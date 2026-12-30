@@ -1,0 +1,130 @@
+Aerosani 1.2.0, Minecraft 1.21.1, NeoForge 21.1.268, SBW 0.8.9.2-hotfix, Java 21
+Release SHA256 aad33bfcd14365c15b10656f74c27ed564f7e2fac4a1e7660ddcf9792d624eeb
+
+Integrated server and client - selected samples
+Kit CONSUME after=0
+add=true energy=1200000 maxHp=48.0 seats=2 box=AABB[7.752, -60.0, 7.18] -> [9.248, -58.971999999999994, 9.836]
+Seat driver=true passenger0=true
+Client 3 modelEntries=3 OBB=11 seat 0
+client 15 kmh=0.0 rpm=1.1464655 turn=0.0 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+client 30 kmh=0.0 rpm=1.1499891 turn=0.0 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+Render test distance=7.0 model=0
+Render test distance=23.0 model=0
+Render test distance=24.0 model=0
+Render test distance=54.0 model=0
+Render test distance=63.0 model=0
+Render test distance=64.0 model=24
+Render test distance=80.0 model=24
+Render test distance=93.0 model=24
+Render test distance=94.0 model=54
+Render test distance=105.0 model=54
+client 45 kmh=0.0 rpm=1.1499999 turn=0.0 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+client 75 kmh=0.0 rpm=1.1499999 turn=0.0 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+client 90 kmh=0.0 rpm=1.1499999 turn=0.0 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+Added guest=true seat=1
+Chassis hp 48.0 engine=22.0 L=12.0 R=12.0 menu=true slots=27
+client 105 kmh=0.0 rpm=1.1499999 turn=0.5235988 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+client 120 kmh=0.0 rpm=1.1499999 turn=0.0454515 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+client 135 kmh=0.0 rpm=1.1499999 turn=0.0 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+client 165 kmh=0.0 rpm=1.1499999 turn=0.0 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+client 180 kmh=0.0 rpm=1.1499999 turn=0.5235988 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+client 195 kmh=0.0 rpm=1.1499999 turn=0.0 wheel=0.0 bb=AABB[8.199999988079071, -58.967000000000006, 8.375624988079071] -> [8.800000011920929, -57.89068754768372, 8.975625011920929]
+client 210 kmh=14.580226629127038 rpm=2.4371738 turn=0.0 wheel=-1.8822412 bb=AABB[8.199999988079071, -58.967000000000006, 9.448854890977007] -> [8.800000011920929, -57.89068754768372, 10.048854914818865]
+client 225 kmh=41.13618272730101 rpm=4.562559 turn=0.0 wheel=-13.314493 bb=AABB[8.199999988079071, -58.967000000000006, 15.967378428682757] -> [8.800000011920929, -57.89068754768372, 16.567378452524615]
+client 240 kmh=0.03665221041293067 rpm=1.2329319 turn=0.0 wheel=-16.454967 bb=AABB[8.199999988079071, -58.967000000000006, 17.758034232438337] -> [8.800000011920929, -57.89068754768372, 18.358034256280195]
+client 255 kmh=2.2835909486538593E-6 rpm=1.1502619 turn=0.0 wheel=-16.454819 bb=AABB[8.199999988079071, -58.967000000000006, 17.75794920682907] -> [8.800000011920929, -57.89068754768372, 18.35794923067093]
+client 270 kmh=1.670153380641084E-10 rpm=1.1500008 turn=0.0 wheel=-16.454819 bb=AABB[8.199999988079071, -58.967000000000006, 17.75794920682907] -> [8.800000011920929, -57.89068754768372, 18.35794923067093]
+client 285 kmh=-13.437349108112997 rpm=5.6707025 turn=0.0 wheel=-13.785697 bb=AABB[8.199999988079071, -58.967000000000006, 16.236050491205482] -> [8.800000011920929, -57.89068754768372, 16.83605051504734]
+client 300 kmh=-17.997666560421873 rpm=7.721506 turn=0.0 wheel=-7.4643836 bb=AABB[8.199999988079071, -58.967000000000006, 12.631717413611918] -> [8.800000011920929, -57.89068754768372, 13.231717437453776]
+Passenger=1 box=AABB[8.199999988079071, -58.967, 10.519764523492643] -> [8.800000011920929, -57.646250047683715, 11.119764547334501] intersects=false
+RAY 0.175625 0.6 hull=true driver=false rear=false headshot=false
+RAY 0.175625 0.89 hull=true driver=false rear=false headshot=false
+RAY 0.175625 1.1 hull=false driver=true rear=false headshot=false
+RAY 0.175625 1.43 hull=false driver=true rear=false headshot=false
+RAY 0.175625 1.93 hull=false driver=true rear=false headshot=true
+RAY 0.175625 2.2 hull=false driver=false rear=false headshot=false
+RAY 0.175625 2.52 hull=false driver=false rear=false headshot=false
+RAY -0.69125 0.6 hull=true driver=false rear=false headshot=false
+RAY -0.69125 0.89 hull=true driver=false rear=false headshot=false
+RAY -0.69125 1.1 hull=false driver=false rear=true headshot=false
+RAY -0.69125 1.43 hull=false driver=false rear=true headshot=false
+RAY -0.69125 1.93 hull=false driver=false rear=true headshot=true
+RAY -0.69125 2.2 hull=false driver=false rear=true headshot=true
+RAY -0.69125 2.52 hull=false driver=false rear=false headshot=false
+client 315 kmh=-0.037036207553494516 rpm=1.4257855 turn=0.0 wheel=-5.280747 bb=AABB[8.199999988079071, -58.967000000000006, 11.386634554956103] -> [8.800000011920929, -57.89068754768372, 11.986634578797961]
+Hits t=318 hp=48.0 driver=20.0 rear=20.0 vehicleYaw=0.0
+Bullet add=true y=1.43 z=0.175625
+Hits t=324 hp=48.0 driver=14.0 rear=20.0 vehicleYaw=0.0
+client 330 kmh=1.9788948610263734E-4 rpm=1.1508658 turn=0.5235988 wheel=-5.28074 bb=AABB[8.199999988079071, -58.967000000000006, 11.386631061306073] -> [8.800000011920929, -57.89068754768372, 11.98663108514793]
+Hits t=336 hp=48.0 driver=14.0 rear=20.0 vehicleYaw=0.0
+Bullet add=true y=1.48 z=-0.69125
+client 345 kmh=9.939045606115303E-8 rpm=0.007646586 turn=0.0 wheel=-5.280754 bb=AABB[8.199999988079071, -58.967000000000006, 11.386639523492644] -> [8.800000011920929, -57.89068754768372, 11.986639547334502]
+Hits t=346 hp=48.0 driver=14.0 rear=14.0 vehicleYaw=0.0
+Battery energy=100000 ATV before=0
+Hits t=360 hp=48.0 driver=14.0 rear=14.0 vehicleYaw=0.0
+client 360 kmh=7.269134881264381E-12 rpm=2.350181E-5 turn=0.0 wheel=-5.280754 bb=AABB[8.199999988079071, -58.967000000000006, 11.386639523492644] -> [8.800000011920929, -57.89068754768372, 11.986639547334502]
+Bullet add=true y=0.89 z=0.175625
+Hits t=369 hp=42.0 driver=14.0 rear=14.0 vehicleYaw=0.0
+client 375 kmh=5.316438219128695E-16 rpm=1.1448022 turn=0.0 wheel=-5.280754 bb=AABB[8.199999988079071, -58.967000000000006, 11.386639523492644] -> [8.800000011920929, -57.89068754768372, 11.986639547334502]
+Hits t=383 hp=42.0 driver=14.0 rear=14.0 vehicleYaw=0.0
+After battery=100000 item=1 superbwarfare:battery cell left=0
+Guest left, rear=true
+client 390 kmh=3.888291495410523E-20 rpm=0.36158085 turn=0.0 wheel=-5.280754 bb=AABB[8.199999988079071, -58.967, 10.519764523492643] -> [8.800000011920929, -57.646250047683715, 11.119764547334501]
+Guest seat on server=1 body=AABB[8.199999988079071, -58.967, 10.519764523492643] -> [8.800000011920929, -57.646250047683715, 11.119764547334501] driver=null
+client 405 kmh=2.8437856568865786E-24 rpm=0.00111132 turn=0.0 wheel=-5.280754 bb=AABB[8.199999988079071, -58.967, 10.519764523492643] -> [8.800000011920929, -57.646250047683715, 11.119764547334501]
+dismount AABB[6.849999988079071, -59.88, 10.591014523492644] -> [7.450000011920929, -58.08000004768372, 11.191014547334502]
+Complete
+
+Dedicated server - selected samples
+NET-ATV Loaded saved ATV energy=1195014 hp=48.0
+NET-ATV Menu used=CONSUME type=com.atsuishio.superbwarfare.inventory.menu.SmallVehicleContainerMenu
+NET-ATV mount=CONSUME
+NET-ATV passenger=CONSUME
+NET-ATV tick=80 seats=0/1 x=8.500 y=-60.000 z=8.500 yaw=0.0 turn=-0.448 kmh=0.0 input=false/false/false power=0.00 hp=48.0 charge=1200000
+NET-ATV Horn working=true inventory=27
+NET-ATV tick=100 seats=0/1 x=8.500 y=-60.000 z=9.573 yaw=0.0 turn=0.000 kmh=16.8 input=true/false/false power=0.84 hp=48.0 charge=1199908
+NET-ATV tick=130 seats=0/1 x=8.500 y=-59.027 z=27.367 yaw=0.0 turn=0.000 kmh=63.1 input=true/false/false power=1.00 hp=48.0 charge=1199189
+NET-ATV tick=140 seats=0/1 x=8.500 y=-59.027 z=36.947 yaw=0.0 turn=0.000 kmh=72.0 input=true/false/false power=1.00 hp=48.0 charge=1198949
+NET-ATV tick=150 seats=0/1 x=8.500 y=-59.989 z=46.847 yaw=0.0 turn=0.000 kmh=70.9 input=true/false/false power=1.00 hp=48.0 charge=1198709
+NET-ATV tick=190 seats=0/1 x=8.500 y=-59.989 z=89.111 yaw=0.0 turn=0.000 kmh=86.4 input=true/false/true power=1.15 hp=48.0 charge=1197682
+NET-ATV tick=230 seats=0/1 x=1.228 y=-59.989 z=129.919 yaw=46.9 turn=0.000 kmh=35.1 input=false/false/false power=0.04 hp=48.0 charge=1196714
+NET-ATV tick=280 seats=0/1 x=-2.244 y=-59.989 z=146.232 yaw=4.1 turn=0.000 kmh=58.9 input=true/false/false power=1.00 hp=48.0 charge=1195975
+NET-ATV tick=330 seats=0/1 x=-2.290 y=-59.989 z=146.877 yaw=4.1 turn=0.000 kmh=18.0 input=false/true/false power=-1.00 hp=48.0 charge=1195437
+NET-ATV tick=360 seats=0/1 x=-1.987 y=-59.989 z=142.642 yaw=4.1 turn=0.000 kmh=0.0 input=false/false/false power=0.00 hp=48.0 charge=1194990
+NET-ATV tick=390 seats=0/1 x=-1.987 y=-59.989 z=142.642 yaw=4.1 turn=0.000 kmh=0.0 input=false/false/false power=0.00 hp=48.0 charge=1194990
+NET-ATV Barrier=BlockPos{x=-1, y=-60, z=142} driver exit=(-0.6550108112620512, -59.869126066183036, 142.9383657524643) alternate=(-3.2895181213475153, -59.869126066183036, 141.92753847869358)
+NET-ATV Blocked exit actual=(-3.2895181213475153, -59.869126066183036, 141.92753847869358) clear=true delta=0.0
+NET-ATV Released on exit=true
+NET-ATV Dismounted height 1.7999999523162842 passenger=1
+NET-ATV After exit driver=(-3.2895181213475153, -60.0, 141.92753847869358)
+NET-ATV tick=410 seats=-1/1 x=-1.987 y=-59.989 z=142.642 yaw=4.1 turn=0.000 kmh=0.0 input=false/false/false power=0.00 hp=48.0 charge=1194990
+NET-ATV swap=true
+NET-ATV tick=420 seats=-1/0 x=-1.987 y=-59.989 z=142.642 yaw=4.1 turn=0.000 kmh=0.0 input=false/false/false power=0.00 hp=48.0 charge=1194990
+NET-ATV Driver move rear=true released=true
+NET-ATV tick=430 seats=-1/1 x=-1.987 y=-59.989 z=142.642 yaw=4.1 turn=0.000 kmh=0.0 input=false/false/false power=0.00 hp=48.0 charge=1194990
+NET-ATV Passenger restored 1.7999999523162842
+NET-ATV RESULT samples=319 overlap=0 top=86.39999999999999 backwards=-17.999999417975857 yaw=46.86037826538086 steering=0.5235987901687622 climb=0.9732934506860431 hp=48.0 en=1194990
+NET-ATV END
+
+Driver client (unfocused client sends SBW VehicleMovementMessage directly)
+NET-ATV KEYS key.keyboard.w boost=key.keyboard.left.control horn=key.keyboard.v swap=key.keyboard.left.shift
+NET-ATV Input focus=false grabbed=false SBW paused=true
+NET-ATV tick=1 seat=0 count=1 x=8.500 y=-60.000 z=8.500 yaw=0.0 turn=0.000 kmh=0.0 wheel=0.000 health=48.0 energy=1200000
+NET-ATV tick=10 seat=0 count=1 x=8.500 y=-60.000 z=8.500 yaw=0.0 turn=0.000 kmh=0.0 wheel=0.000 health=48.0 energy=1200000
+NET-ATV tick=120 seat=0 count=2 x=8.500 y=-59.989 z=83.110 yaw=0.0 turn=0.000 kmh=81.6 wheel=-130.852 health=48.0 energy=1197822
+NET-ATV tick=210 seat=0 count=2 x=-2.045 y=-59.989 z=142.326 yaw=5.4 turn=0.000 kmh=46.4 wheel=-240.579 health=48.0 energy=1196095
+NET-ATV tick=310 seat=0 count=2 x=-1.987 y=-59.989 z=142.642 yaw=5.4 turn=0.000 kmh=0.0 wheel=-241.123 health=48.0 energy=1194990
+NET-ATV tick=320 seat=0 count=2 x=-1.987 y=-59.989 z=142.642 yaw=5.4 turn=0.000 kmh=0.0 wheel=-241.123 health=48.0 energy=1194990
+NET-ATV EXIT timeout=false done=true
+
+Passenger client
+NET-ATV Input focus=true grabbed=true SBW paused=false
+NET-ATV tick=1 seat=1 count=2 x=8.500 y=-60.000 z=8.500 yaw=0.0 turn=-0.236 kmh=0.0 wheel=0.000 health=48.0 energy=1200000
+NET-ATV tick=10 seat=1 count=2 x=8.500 y=-60.000 z=8.500 yaw=0.0 turn=-0.376 kmh=0.0 wheel=0.000 health=48.0 energy=1200000
+NET-ATV tick=120 seat=1 count=2 x=8.500 y=-59.989 z=97.453 yaw=0.0 turn=0.000 kmh=86.3 wheel=-156.007 health=48.0 energy=1197486
+NET-ATV tick=210 seat=1 count=2 x=-2.620 y=-59.989 z=150.316 yaw=5.4 turn=0.000 kmh=39.9 wheel=-254.640 health=48.0 energy=1195888
+NET-ATV tick=310 seat=1 count=2 x=-1.987 y=-59.989 z=142.642 yaw=5.4 turn=0.000 kmh=0.0 wheel=-241.137 health=48.0 energy=1194990
+NET-ATV tick=320 seat=1 count=2 x=-1.987 y=-59.989 z=142.642 yaw=5.4 turn=0.000 kmh=0.0 wheel=-241.137 health=48.0 energy=1194990
+NET-ATV tick=340 seat=0 count=1 x=-1.987 y=-59.989 z=142.642 yaw=5.4 turn=0.000 kmh=0.0 wheel=-241.137 health=48.0 energy=1194990
+NET-ATV tick=350 seat=1 count=1 x=-1.987 y=-59.989 z=142.642 yaw=5.4 turn=0.000 kmh=0.0 wheel=-241.137 health=48.0 energy=1194990
+NET-ATV EXIT timeout=false done=true

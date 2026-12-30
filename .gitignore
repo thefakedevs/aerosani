@@ -1,6 +1,7 @@
 .gradle/
 .work/
 build/
+/logs/
 run*/
 .idea/
 __pycache__/

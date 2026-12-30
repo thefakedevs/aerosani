@@ -1,1 +1,8 @@
-{"entity.aerosani.nkl_26":"NKL-26 Aerosled","item.aerosani.nkl_26":"NKL-26 Aerosled","weapon.aerosani.dt":"DT-29 • 7.62 mm"}
+{
+  "entity.aerosani.nkl_26": "NKL-26 Aerosled",
+  "item.aerosani.nkl_26": "NKL-26 Aerosled",
+  "weapon.aerosani.dt": "DT-29 • 7.62 mm",
+  "entity.aerosani.atv_4x4": "Military ATV 4×4",
+  "item.aerosani.atv_4x4": "Military ATV 4×4",
+  "subtitles.aerosani.atv_engine": "ATV engine runs"
+}
