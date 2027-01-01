@@ -17,6 +17,7 @@ public final class SledRenderer extends BasicVehicleRenderer {
 
     @SubscribeEvent public static void register(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(Aerosani.NKL.get(), SledRenderer::new);
+        event.registerEntityRenderer(Aerosani.ATV.get(), AtvRenderer::new);
     }
 
     @Override public void transformCustomModelPart(VehicleEntity entity, VehicleModelInstance model,

@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.151'
 }
 group = 'ru.svocraft'
-version = '1.1.1'
+version = '1.2.1'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 repositories {
     mavenCentral()
@@ -33,6 +33,7 @@ dependencies {
 }
 neoForge {
     version = '21.1.268'
+    addModdingDependenciesTo(sourceSets.test)
     runs {
         client { client() }
         server { server(); programArgument '--nogui'; gameDirectory = file('runServer') }
@@ -40,4 +41,19 @@ neoForge {
     mods { aerosani { sourceSet sourceSets.main } }
 }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+// Blockbench exports are also the source of the three in-game models.
+processResources {
+    from('model/atv_4x4') {
+        include 'atv_4x4.geo.json'
+        into 'assets/aerosani/models/bedrock/vehicle'
+    }
+    from('model/atv_4x4') {
+        include 'atv_4x4.lod*.geo.json'
+        into 'assets/aerosani/models/bedrock/vehicle_lod'
+    }
+    from('model/atv_4x4') {
+        include 'atv_4x4.png'
+        into 'assets/aerosani/textures/bedrock/vehicle'
+    }
+}
 test { useJUnit() }

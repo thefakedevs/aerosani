@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.svocraft.aerosani.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["AtvRiderBoundsMixin"],
+  "client": ["AtvPlayerModelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

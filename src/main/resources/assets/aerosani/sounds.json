@@ -1,0 +1,10 @@
+{
+  "atv.idle": {
+    "subtitle": "subtitles.aerosani.atv_engine",
+    "sounds": [{ "name": "aerosani:vehicle/atv/idle", "attenuation_distance": 48 }]
+  },
+  "atv.load": {
+    "subtitle": "subtitles.aerosani.atv_engine",
+    "sounds": [{ "name": "aerosani:vehicle/atv/load", "attenuation_distance": 48 }]
+  }
+}

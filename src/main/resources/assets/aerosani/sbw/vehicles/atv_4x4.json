@@ -1,0 +1,18 @@
+{
+  "Models": [
+    {
+      "Model": "aerosani:models/bedrock/vehicle/atv_4x4.geo.json",
+      "Texture": "aerosani:textures/bedrock/vehicle/atv_4x4.png"
+    },
+    {
+      "Model": "aerosani:models/bedrock/vehicle_lod/atv_4x4.lod1.geo.json",
+      "Texture": "aerosani:textures/bedrock/vehicle/atv_4x4.png",
+      "LODDistance": 24
+    },
+    {
+      "Model": "aerosani:models/bedrock/vehicle_lod/atv_4x4.lod2.geo.json",
+      "Texture": "aerosani:textures/bedrock/vehicle/atv_4x4.png",
+      "LODDistance": 54
+    }
+  ]
+}

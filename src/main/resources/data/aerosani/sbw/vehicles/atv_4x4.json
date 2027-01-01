@@ -1,0 +1,69 @@
+{
+  "Type": "Car",
+  "MaxHealth": 48,
+  "DamageModifiers": [
+    "#minecraft:is_explosion * 1.5",
+    "superbwarfare:vehicle_strike * 1.75"
+  ],
+  "Mass": 0.54,
+  "UpStep": 1.05,
+  "MaxEnergy": 1200000,
+  "EngineType": "Wheel",
+  "EngineInfo": {
+    "EnergyCostRate": 24,
+    "MaxForwardSpeedRate": 1.0,
+    "MaxBackwardSpeedRate": 0.25,
+    "Increment": 0.031,
+    "Decrement": 0.014,
+    "SteeringSpeed": 0.118,
+    "WheelRotSpeed": 1.75381,
+    "WheelDifferential": 0.575,
+    "EngineSoundVolume": 0.55
+  },
+  "EngineSound": "minecraft:intentionally_empty",
+  "HornSound": "superbwarfare:car_horn",
+  "VehicleContainerType": "Small",
+  "VehicleIcon": "aerosani:textures/vehicle_icon/atv_4x4_icon.png",
+  "ContainerIcon": "superbwarfare:textures/gui/vehicle/type/civilian.png",
+  "ThirdPersonCameraPos": [0,0.65,2.95],
+  "TerrainCompat": [[0.575,0,0.86125],[-0.575,0,0.86125],[0.569,0,-0.859375],[-0.569,0,-0.859375]],
+  "RotateOffsetHeight": 0.54,
+  "TerrainCompatRotateRate": 1.65,
+  "InertiaRotateRate": 0.36,
+  "PartHealth": { "LeftWheel": 12, "RightWheel": 12, "MainEngine": 22 },
+  "DestroyInfo": {
+    "NoWreck": false,
+    "ExplodePassengers": false, "CrashPassengers": false, "ExplodeBlocks": false,
+    "ExplosionDamage": 5, "ExplosionRadius": 1.5
+  },
+  "OBB": [
+    {"Part":"Collision", "Position":[0,0.36,0], "Size":[0.725,0.36,1.27]},
+    {"Part":"WheelLeft", "Position":[0.575,0.38,0.86125], "Size":[0.164,0.363,0.363]},
+    {"Part":"WheelRight","Position":[-0.575,0.38,0.86125],"Size":[0.164,0.363,0.363]},
+    {"Part":"WheelLeft", "Position":[0.569,0.38,-0.859375],"Size":[0.179,0.363,0.363]},
+    {"Part":"WheelRight","Position":[-0.569,0.38,-0.859375],"Size":[0.179,0.363,0.363]},
+    {"Part":"MainEngine","Position":[0,0.512,0.04], "Size":[0.305,0.258,0.46]},
+    {"Position":[0,0.79,0.954], "Size":[0.65,0.17,0.382]},
+    {"Position":[0,0.756,-0.955], "Size":[0.677,0.196,0.365]},
+    {"Position":[0,0.849,0.046], "Size":[0.264,0.114,0.535]},
+    {"Position":[0,0.965,-0.58], "Size":[0.258,0.063,0.27]},
+    {"Position":[0,0.372,0], "Size":[0.632,0.064,0.4]}
+  ],
+  "Seats": [
+    {
+      "Transform":"Vehicle", "Position":[0,0.3093125,0.175625],
+      "IsEnclosed":false, "DamageAbsorbRate":0, "BanHand":true,
+      "CanRotateBody":false, "CanRotateHead":true, "RotateWithVehicle":true,
+      "MinYaw":-90, "MaxYaw":90, "MinPitch":-65, "MaxPitch":68,
+      "CameraPos":{"Transform":"Vehicle","Position":[0,1.965,0.248],"UseFixedCameraPos":true},
+      "DismountInfo":{"Transform":"Vehicle","Position":[1.35,0.12,0.2]}
+    },
+    {
+      "Transform":"Vehicle", "Position":[0,0.55375,-0.69125],
+      "IsEnclosed":false, "DamageAbsorbRate":0, "BanHand":false,
+      "CanRotateBody":false, "CanRotateHead":true, "RotateWithVehicle":true,
+      "CameraPos":{"Transform":"Vehicle","Position":[0,2.167,-0.69],"UseFixedCameraPos":true},
+      "DismountInfo":{"Transform":"Vehicle","Position":[-1.35,0.12,-0.62]}
+    }
+  ]
+}
